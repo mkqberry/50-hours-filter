@@ -1,4 +1,4 @@
-# 50 Hours Filter
+# Long-Form Audio Duration Filter
 
 This repository contains a sanitized Python project prepared for public open-source release.
 
